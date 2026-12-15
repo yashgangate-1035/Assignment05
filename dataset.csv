@@ -1,0 +1,39 @@
+billionaire_name,net_worth_billion,country_long,continent,city,currency,political_leader,military_rank
+Billionaire 01,39.9,United States,North America,New York,USD,Joe Biden (2021),1
+Billionaire 02,19.4,United States,North America,San Francisco,USD,Joe Biden (2021),1
+Billionaire 03,78.6,United States,North America,Seattle,usd,Joe Biden (2021),1
+Billionaire 04,10.1,United States,North America,Austin,USD,Joe Biden (2021),1
+Billionaire 05,65.0,United States,North America,New York,USD,Joe Biden (2021),1
+Billionaire 06,44.8,United States,North America,San Francisco,USD,Joe Biden (2021),1
+Billionaire 07,8.4,United States,North America,Seattle,USD,Joe Biden (2021),1
+Billionaire 08,61.6,United States,North America,Austin,USD,Joe Biden (2021),1
+Billionaire 09,5.9,China,Asia,Beijing,CNY,Xi Jinping (2013),3
+Billionaire 10,52.9,China,Asia,Shenzhen,CNY,Xi Jinping (2013),3
+Billionaire 11,9.8,China,Asia,Hangzhou,CNY,Xi Jinping (2013),3
+Billionaire 12,12.2,China,Asia,Beijing,CNY,Xi Jinping (2013),3
+Billionaire 13,51.8,China,Asia,Shenzhen,CNY,Xi Jinping (2013),3
+Billionaire 14,99.5,China,Asia,Hangzhou,CNY,Xi Jinping (2013),3
+Billionaire 15,16.2,India,Asia,Mumbai,INR,Narendra Modi (2014),4
+Billionaire 16,28.0,India,Asia,New Delhi,INR,Narendra Modi (2014),4
+Billionaire 17,75.9,India,Asia,Bengaluru,INR,Narendra Modi (2014),4
+Billionaire 18,113.8,India,Asia,Mumbai,INR,Narendra Modi (2014),4
+Billionaire 19,69.9,India,Asia,New Delhi,INR,Narendra Modi (2014),4
+Billionaire 20,48.5,India,Asia,Bengaluru,INR,Narendra Modi (2014),4
+Billionaire 21,117.2,Germany,Europe,Munich,EUR,Olaf Scholz (2021),12
+Billionaire 22,7.0,Germany,Europe,Berlin,EUR,Olaf Scholz (2021),12
+Billionaire 23,103.2,Germany,Europe,Munich,EUR,Olaf Scholz (2021),12
+Billionaire 24,35.8,France,Europe,Paris,EUR,Emmanuel Macron (2017),7
+Billionaire 25,18.6,France,Europe,Lyon,EUR,Emmanuel Macron (2017),7
+Billionaire 26,15.5,France,Europe,Paris,EUR,Emmanuel Macron (2017),7
+Billionaire 27,38.1,Russia,Europe,Moscow,RUB,Vladimir Putin (2000),2
+Billionaire 28,98.2,Russia,Europe,Moscow,RUB,Vladimir Putin (2000),2
+Billionaire 29,22.9,United Kingdom,Europe,London,GBP,Keir Starmer (2024),5
+Billionaire 30,70.4,United Kingdom,Europe,London,GBP,Keir Starmer (2024),5
+Billionaire 31,77.2,Brazil,South America,Sao Paulo,BRL,Lula da Silva (2023),11
+Billionaire 32,45.6,Japan,Asia,Tokyo,JPY,Shigeru Ishiba (2024),8
+Billionaire 33,66.4,Japan,Asia,Tokyo,JPY,Shigeru Ishiba (2024),8
+Billionaire 34,8.9,Australia,Oceania,Sydney,AUD,Anthony Albanese (2022),17
+Billionaire 35,8.6,South Africa,Africa,Johannesburg,ZAR,Cyril Ramaphosa (2018),33
+Billionaire 36,25.9,Canada,North America,Toronto,CAD,,26
+Billionaire 37,82.1,Canada,North America,Toronto,CAD,,26
+Billionaire 38,52.2,Nigeria,Africa,Lagos,NGN,Bola Tinubu (2023),
